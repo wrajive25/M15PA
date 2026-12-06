@@ -1,0 +1,25 @@
+Palmer Penguins M15 Assignment
+Rajive Williams
+12/06/2026
+Evaluating the AI Response
+
+Question 1. Did the AI correctly identify both logic errors?
+  		Yes, the AI chatbot that was used was ChatGBT and it correctly identified the
+  		2 errors in the program. The first was on line 14 when calculating the total
+ 	 	penguin counts and the second was on line 17 when finding the max or largest
+  		observed penguin species.
+
+Question 2. Why is it important to verify AI-generated code instead of assuming that its
+            suggestions are correct?
+  		AI-generated responses can be incorrect at times especially if not prompt
+  		correctly. For example, if someone is not sure what the output of a program
+  		should be, they would not know whether or not if the suggestions or solutions
+  		are accurate.
+
+Question 3. What is one potential risk of using AI-generated programming solutions without
+	    reviewing them?
+  		A potential risk of using AI-generated programming without reviewing them is
+  		that the programmer would lack the "Know-How". Meaning, a programmer would
+  		become less involve in the program, they would not be able to fully understand
+  		how the program works, where to look for bugs or errors in the program and
+  		whether or not the program works as it should.
